@@ -10,7 +10,7 @@ from typing import Any, List
 from langchain_groq import ChatGroq
 
 # A lighter alternative is openai/gpt-oss-20b
-MODEL_NAME = os.getenv("MODEL_NAME", "openai/gpt-oss-20b")
+MODEL_NAME = os.getenv("MODEL_NAME", "openai/gpt-oss-120b")
 
 # Groq rate limit, in tokens per minute. Raise TPM_LIMIT if your Groq plan allows more.
 TPM_LIMIT = int(os.getenv("TPM_LIMIT", "8000"))
